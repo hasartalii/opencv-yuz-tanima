@@ -1,0 +1,5 @@
+C:\Users\enish\source\repos\OpenCvNesneTanima\OpenCvNesneTanima\obj\Debug\net8.0\OpenCvNesneTanima.csproj.AssemblyReference.cache
+C:\Users\enish\source\repos\OpenCvNesneTanima\OpenCvNesneTanima\obj\Debug\net8.0\OpenCvNesneTanima.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\enish\source\repos\OpenCvNesneTanima\OpenCvNesneTanima\obj\Debug\net8.0\OpenCvNesneTanima.AssemblyInfoInputs.cache
+C:\Users\enish\source\repos\OpenCvNesneTanima\OpenCvNesneTanima\obj\Debug\net8.0\OpenCvNesneTanima.AssemblyInfo.cs
+C:\Users\enish\source\repos\OpenCvNesneTanima\OpenCvNesneTanima\obj\Debug\net8.0\OpenCvNesneTanima.csproj.CoreCompileInputs.cache
